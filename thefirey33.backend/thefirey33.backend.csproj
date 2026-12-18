@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <RootNamespace>thefirey33_backend</RootNamespace>
+        <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Aspire.Keycloak.Authentication" Version="13.6.4-preview.1.26523.11" />
+        <PackageReference Include="Aspire.Npgsql" Version="13.6.4" />
+        <PackageReference Include="Aspire.Npgsql.EntityFrameworkCore.PostgreSQL" Version="13.6.4" />
+        <PackageReference Include="Aspire.StackExchange.Redis" Version="13.6.4" />
+        <PackageReference Include="Aspire.StackExchange.Redis.OutputCaching" Version="13.6.4" />
+        <PackageReference Include="EFCore.BulkExtensions" Version="10.0.1" />
+        <PackageReference Include="ExifLibrary" Version="1.0.13" />
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.10" />
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.10">
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+            <PrivateAssets>all</PrivateAssets>
+        </PackageReference>
+        <PackageReference Include="Polly" Version="8.7.0" />
+        <PackageReference Include="Scalar.AspNetCore" Version="2.16.17" />
+        <PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.3" />
+        <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.2.3" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\thefirey33.ServiceDefaults\thefirey33.ServiceDefaults.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Folder Include="Images\" />
+        <Folder Include="Migrations\NikoDexRecovery\" />
+        <Folder Include="ServerStorage\" />
+    </ItemGroup>
+
+</Project>

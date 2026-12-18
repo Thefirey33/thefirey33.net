@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="UserContentModel">
+    <attachedFolders />
+    <explicitIncludes>
+      <Path>resources</Path>
+      <Path>thefirey33-fireserver</Path>
+      <Path>thefirey33-frontend</Path>
+      <Path>thefirey33.catpetterz</Path>
+      <Path>thefirey33.contentfilter</Path>
+      <Path>thefirey33.fireserver</Path>
+      <Path>thefirey33.frontend</Path>
+      <Path>thefirey33.frontendold</Path>
+    </explicitIncludes>
+    <explicitExcludes />
+  </component>
+</project>
