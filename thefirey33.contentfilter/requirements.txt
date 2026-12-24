@@ -1,8 +1,0 @@
-fastapi[standard]
-pydantic
-pillow
-discord.py
-better-fastapi-discord
-uvicorn
-starlette
-python-multipart
