@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root {
+    @apply bg-black text-white;
+}
+
+@layer components {
+    .btn {
+        @apply bg-black border-2 flex px-2 border-white rounded-md items-center text-center justify-center shadow-white hover:bg-white hover:text-black transition;
+    }
+}

@@ -1,0 +1,4 @@
+# Ignore for .NET object and bin directories.
+
+bin
+obj
